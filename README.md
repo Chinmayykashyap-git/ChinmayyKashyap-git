@@ -7,9 +7,9 @@
 
 <!-- LOC_STATS:START -->
 **All-Time GitHub Telemetry**
-- **Activity**: `31` commits · `+5,654` / `-1,439` LOC (`+4,215` net) · `31` repositories
-- **Open Source**: `16` PRs (`7` merged) · `1` issue · `7` upstream repos
-- **Top Languages**: `TypeScript/JS` 55% (~39.7k LOC) · `Python` 41% (~29.8k LOC) · `Java` 4% (~2,856 LOC)
+- **Activity**: `78` commits · `+285,027` / `-1,813` LOC (`+283,214` net) · `32` repositories
+- **Open Source**: `16` PRs (`7` merged) · `1` issue · `8` upstream repos
+- **Top Languages**: `TypeScript/JS` 66% (~42.3k LOC) · `Java` 14% (~9,146 LOC) · `Python` 13% (~8,032 LOC) · `C++` 7% (~4,484 LOC) · `Assembly` 0.2% (~103 LOC) · `Shell` 0.1% (~59 LOC)
 <!-- LOC_STATS:END -->
 
 [LinkedIn](https://www.linkedin.com/in/chinmay-kashyap-216108307) · [wrkchinmay@gmail.com](mailto:wrkchinmay@gmail.com)
