@@ -8,7 +8,7 @@
 <!-- LOC_STATS:START -->
 **All-Time GitHub Telemetry**
 - **Activity**: `78` commits · `+285,027` / `-1,813` LOC (`+283,214` net) · `32` repositories
-- **Open Source**: `16` PRs (`7` merged) · `1` issue · `8` upstream repos
+- **Open Source**: `16` PRs (`8` merged) · `1` issue · `8` upstream repos
 - **Top Languages**: `TypeScript/JS` 66% (~42.3k LOC) · `Java` 14% (~9,146 LOC) · `Python` 13% (~8,032 LOC) · `C++` 7% (~4,484 LOC) · `Assembly` 0.2% (~103 LOC) · `Shell` 0.1% (~59 LOC)
 <!-- LOC_STATS:END -->
 
